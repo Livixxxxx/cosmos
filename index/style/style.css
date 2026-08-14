@@ -1,0 +1,37 @@
+body {
+  background-color: #0b1026;
+  font-size: 18px;
+  color: #e6ecff;
+  text-align: center;
+}
+
+header {
+  background-color: #111a3d;
+  border: 2 px solid #89a8ff;
+}
+
+h1 {
+  color: #ffffff
+}
+
+main {
+  background-color: #0b1026;
+}
+
+h2 {
+  color:#ffd36e;
+  font-size: 30px;
+}
+
+footer {
+   background-color: #111a3d;
+  border: 2 px solid #89a8ff;
+}
+
+a {
+  color: #7dd3fc;
+}
+
+img {
+	border: 3px solid #89a8ff;
+}
